@@ -1,0 +1,1 @@
+{"className":"com.example.todoapp.receiver.Hilt_NetworkReceiver","classAnnotations":["dagger.hilt.android.internal.OnReceiveBytecodeInjectionMarker"],"interfaces":[],"superClasses":["android.content.BroadcastReceiver","java.lang.Object"]}

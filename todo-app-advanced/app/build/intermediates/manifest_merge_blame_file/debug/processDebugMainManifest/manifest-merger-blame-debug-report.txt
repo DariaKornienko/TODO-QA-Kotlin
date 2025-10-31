@@ -1,0 +1,411 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.todoapp.advanced"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Разрешения для интернет-соединения и фоновой синхронизации -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:6:5-67
+12-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:7:5-79
+13-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.WAKE_LOCK" />
+14-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:8:5-68
+14-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:8:22-65
+15    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+15-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:9:5-81
+15-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:9:22-78
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+16-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:10:5-77
+16-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:10:22-74
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+17-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:11:5-87
+17-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:11:22-84
+18
+19    <permission
+19-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+20        android:name="com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:13:5-75:19
+26        android:name="com.example.todoapp.TodoApplication"
+26-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:14:9-40
+27        android:allowBackup="true"
+27-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:15:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:label="@string/app_name"
+31-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:16:9-41
+32        android:supportsRtl="true"
+32-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:17:9-35
+33        android:testOnly="true"
+34        android:theme="@android:style/Theme.Material.Light" >
+34-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:18:9-60
+35        <activity
+35-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:21:9-30:20
+36            android:name="com.example.todoapp.MainActivity"
+36-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:22:13-41
+37            android:exported="true"
+37-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:23:13-36
+38            android:label="@string/app_name"
+38-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:24:13-45
+39            android:theme="@android:style/Theme.Material.Light" >
+39-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:25:13-64
+40            <intent-filter>
+40-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:26:13-29:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:27:17-69
+41-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:27:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:28:17-77
+43-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:28:27-74
+44            </intent-filter>
+45        </activity>
+46
+47        <!-- Content Provider для доступа к данным задач -->
+48        <provider
+48-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:33:9-38:83
+49            android:name="com.example.todoapp.provider.TodoContentProvider"
+49-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:34:13-57
+50            android:authorities="com.example.todoapp.provider"
+50-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:35:13-63
+51            android:exported="true"
+51-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:36:13-36
+52            android:readPermission="android.permission.READ_EXTERNAL_STORAGE"
+52-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:37:13-78
+53            android:writePermission="android.permission.WRITE_EXTERNAL_STORAGE" />
+53-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:38:13-80
+54
+55        <!-- Broadcast Receivers -->
+56        <receiver
+56-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:41:9-49:20
+57            android:name="com.example.todoapp.receiver.BootReceiver"
+57-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:42:13-50
+58            android:enabled="true"
+58-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:43:13-35
+59            android:exported="true" >
+59-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:44:13-36
+60            <intent-filter android:priority="1000" >
+60-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:45:13-48:29
+60-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:45:28-51
+61                <action android:name="android.intent.action.BOOT_COMPLETED" />
+61-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:17-79
+61-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:25-76
+62
+63                <category android:name="android.intent.category.DEFAULT" />
+63-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:47:17-76
+63-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:47:27-73
+64            </intent-filter>
+65        </receiver>
+66        <receiver
+66-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:51:9-58:20
+67            android:name="com.example.todoapp.receiver.NetworkReceiver"
+67-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:52:13-53
+68            android:enabled="true"
+68-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:53:13-35
+69            android:exported="true" >
+69-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:54:13-36
+70            <intent-filter>
+70-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:55:13-57:29
+71                <action android:name="android.net.conn.CONNECTIVITY_ACTION" />
+71-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:56:17-79
+71-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:56:25-76
+72            </intent-filter>
+73        </receiver>
+74
+75        <!-- WorkManager Foreground Service -->
+76        <service
+76-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:68:9-73:56
+77            android:name="androidx.work.impl.foreground.SystemForegroundService"
+77-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:69:13-81
+78            android:directBootAware="false"
+78-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:70:13-44
+79            android:enabled="@bool/enable_system_foreground_service_default"
+79-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:71:13-77
+80            android:exported="false"
+80-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:72:13-37
+81            android:foregroundServiceType="dataSync" />
+81-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:73:13-53
+82
+83        <provider
+83-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:29:9-37:20
+84            android:name="androidx.startup.InitializationProvider"
+84-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:30:13-67
+85            android:authorities="com.example.todoapp.advanced.androidx-startup"
+85-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:31:13-68
+86            android:exported="false" >
+86-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:32:13-37
+87            <meta-data
+87-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:34:13-36:52
+88                android:name="androidx.work.WorkManagerInitializer"
+88-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:35:17-68
+89                android:value="androidx.startup" />
+89-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:36:17-49
+90            <meta-data
+90-->[androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+91-->[androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+92                android:value="androidx.startup" />
+92-->[androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+94-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+95                android:value="androidx.startup" />
+95-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+96            <meta-data
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+98                android:value="androidx.startup" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+99        </provider>
+100
+101        <service
+101-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:39:9-45:35
+102            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+102-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:40:13-88
+103            android:directBootAware="false"
+103-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:41:13-44
+104            android:enabled="@bool/enable_system_alarm_service_default"
+104-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:42:13-72
+105            android:exported="false" />
+105-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:43:13-37
+106        <service
+106-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:46:9-52:35
+107            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+107-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:47:13-84
+108            android:directBootAware="false"
+108-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:48:13-44
+109            android:enabled="@bool/enable_system_job_service_default"
+109-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:49:13-70
+110            android:exported="true"
+110-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:50:13-36
+111            android:permission="android.permission.BIND_JOB_SERVICE" />
+111-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:51:13-69
+112
+113        <receiver
+113-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:61:9-66:35
+114            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+114-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:62:13-88
+115            android:directBootAware="false"
+115-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:63:13-44
+116            android:enabled="true"
+116-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:64:13-35
+117            android:exported="false" />
+117-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:65:13-37
+118        <receiver
+118-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:67:9-77:20
+119            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+119-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:68:13-106
+120            android:directBootAware="false"
+120-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:69:13-44
+121            android:enabled="false"
+121-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:70:13-36
+122            android:exported="false" >
+122-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:71:13-37
+123            <intent-filter>
+123-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:73:13-76:29
+124                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+124-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:17-87
+124-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:25-84
+125                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+125-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:17-90
+125-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:25-87
+126            </intent-filter>
+127        </receiver>
+128        <receiver
+128-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:78:9-88:20
+129            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+129-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:79:13-104
+130            android:directBootAware="false"
+130-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:80:13-44
+131            android:enabled="false"
+131-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:81:13-36
+132            android:exported="false" >
+132-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:82:13-37
+133            <intent-filter>
+133-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:84:13-87:29
+134                <action android:name="android.intent.action.BATTERY_OKAY" />
+134-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:17-77
+134-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:25-74
+135                <action android:name="android.intent.action.BATTERY_LOW" />
+135-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:17-76
+135-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:25-73
+136            </intent-filter>
+137        </receiver>
+138        <receiver
+138-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:89:9-99:20
+139            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+139-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:90:13-104
+140            android:directBootAware="false"
+140-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:91:13-44
+141            android:enabled="false"
+141-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:92:13-36
+142            android:exported="false" >
+142-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:93:13-37
+143            <intent-filter>
+143-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:95:13-98:29
+144                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+144-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:17-83
+144-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:25-80
+145                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+145-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:17-82
+145-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:25-79
+146            </intent-filter>
+147        </receiver>
+148        <receiver
+148-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:100:9-109:20
+149            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+149-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:101:13-103
+150            android:directBootAware="false"
+150-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:102:13-44
+151            android:enabled="false"
+151-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:103:13-36
+152            android:exported="false" >
+152-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:104:13-37
+153            <intent-filter>
+153-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:106:13-108:29
+154                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+154-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:17-79
+154-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:25-76
+155            </intent-filter>
+156        </receiver>
+157        <receiver
+157-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:110:9-121:20
+158            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+158-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:111:13-88
+159            android:directBootAware="false"
+159-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:112:13-44
+160            android:enabled="false"
+160-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:113:13-36
+161            android:exported="false" >
+161-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:114:13-37
+162            <intent-filter>
+162-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:116:13-120:29
+163                <action android:name="android.intent.action.BOOT_COMPLETED" />
+163-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:17-79
+163-->/Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:25-76
+164                <action android:name="android.intent.action.TIME_SET" />
+164-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:17-73
+164-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:25-70
+165                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+165-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:17-81
+165-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:25-78
+166            </intent-filter>
+167        </receiver>
+168        <receiver
+168-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:122:9-131:20
+169            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+169-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:123:13-99
+170            android:directBootAware="false"
+170-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:124:13-44
+171            android:enabled="@bool/enable_system_alarm_service_default"
+171-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:125:13-72
+172            android:exported="false" >
+172-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:126:13-37
+173            <intent-filter>
+173-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:128:13-130:29
+174                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+174-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:17-98
+174-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:25-95
+175            </intent-filter>
+176        </receiver>
+177        <receiver
+177-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:132:9-142:20
+178            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+178-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:133:13-78
+179            android:directBootAware="false"
+179-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:134:13-44
+180            android:enabled="true"
+180-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:135:13-35
+181            android:exported="true"
+181-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:136:13-36
+182            android:permission="android.permission.DUMP" >
+182-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:137:13-57
+183            <intent-filter>
+183-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:139:13-141:29
+184                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+184-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:17-88
+184-->[androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:25-85
+185            </intent-filter>
+186        </receiver>
+187
+188        <activity
+188-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+189            android:name="androidx.compose.ui.tooling.PreviewActivity"
+189-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+190            android:exported="true" />
+190-->[androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+191        <activity
+191-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
+192            android:name="androidx.activity.ComponentActivity"
+192-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
+193            android:exported="true" />
+193-->[androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
+194
+195        <service
+195-->[androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+196            android:name="androidx.room.MultiInstanceInvalidationService"
+196-->[androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+197            android:directBootAware="true"
+197-->[androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+198            android:exported="false" />
+198-->[androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+199
+200        <receiver
+200-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+201            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+201-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+202            android:directBootAware="false"
+202-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+203            android:enabled="true"
+203-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+204            android:exported="true"
+204-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+205            android:permission="android.permission.DUMP" >
+205-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+206            <intent-filter>
+206-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+207                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+207-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+207-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+208            </intent-filter>
+209            <intent-filter>
+209-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+210                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+210-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+211            </intent-filter>
+212            <intent-filter>
+212-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+213                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+213-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+214            </intent-filter>
+215            <intent-filter>
+215-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+216                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+216-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+217            </intent-filter>
+218        </receiver>
+219    </application>
+220
+221</manifest>

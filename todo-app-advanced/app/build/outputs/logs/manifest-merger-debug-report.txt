@@ -1,0 +1,719 @@
+-- Merging decision tree log ---
+provider#androidx.work.impl.WorkManagerInitializer
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:61:9-65:35
+	tools:node
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:65:13-32
+	android:authorities
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:63:13-68
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:64:13-37
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:62:13-69
+manifest
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:2:1-77:12
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:2:1-77:12
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:2:1-77:12
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:2:1-77:12
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/45314c7a2de725c8fea51892f732b1b5/transformed/work-runtime-ktx-2.9.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/da03dc7780a3c89bbeb95b4407c1aa0e/transformed/hilt-work-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/bb8f87c1b833fb06f3daedadec3261a6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/2723ab5965872a4b8ee8bb699aee5941/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/f1c53d8c3bf4fe73a3ecae0febe4de3d/transformed/navigation-common-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/d4fd371423a4bfaf0c68ce0ea138e032/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/48740bcc6c82a9e47c03195e214e10b6/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/db68150a738946f0a1d2e79f43cca66a/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/c03bfcb639e2a483715a65a536f2bbfd/transformed/navigation-compose-2.8.5/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/58ca0e731d9e49e423b50d50a9fd64e8/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/db0b5e4af6956eb95f74947beb6a2d6d/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/e75f3ed6d967d60c408e34b8a482b70b/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/79d72d5c8a441e711591452cf67c5ee6/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/36045a46e5338fab2d14f085a86f500a/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/956c2f1ed281e5f09dde81b365f19eaf/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/baea8551e04702bd83accdfbc02719a0/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/942ee7ea0256a0813aa57c68cc6f2aa0/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/6d2440d91b8ca5a5a04c63fa1ff3d851/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be1897c719aa461820318ebe58a81910/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f96d4d6e9e75426fdb2da44873cf7400/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f33c6e318dc50d931569cde748611034/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/987a73308b3de379455abd9c684f704f/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/a01c5c4e3c03dc28d33c3fa39588d5f3/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/aa3cef8084b370d5f2aa8006d3dce82a/transformed/hilt-android-2.50/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dafna/.gradle/caches/8.14.2/transforms/ece12c9ae43758b35df0f75592a0d0a5/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/0fb92d267aa85383126a5a1dc5ed07b8/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/f02f6eaba02b8b1f453de72e9cd7385a/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/604663ff3e0211e3370c5e97410515a6/transformed/activity-compose-1.9.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/779d5eec53e33aa9bbd08536c3fe7467/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/34e1b7a23f4fc345281e2059f985eab0/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/29958f319a38759a1b229dce5797f1f7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/0e50014f036547b2f28773a3f772a269/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/70126eeb3bd4c61bea3184c599a689f4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/3a17b1dd3786bf869fc111a532b669e6/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/0fd27a0f708737e5b6085d557baf2e63/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/c6eb4689b2accd797c354fffa543edf8/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/477fa06ebbe8453737731ff5051db6a5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/f6870c5c66bd687d27fd73f1dca4da4e/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/d2d4f674c5525b9d17439af2a3be5df9/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/fb6a2e34ef08892a9d093bb6340b1daf/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/38ed932ed815965697cc61ba04cbd33d/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/280712c2f5d7edc728e5a07aba41944b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/76b17840e8a333d2f4e985075190f5e7/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/504033d29f04df31a1b52a1fe58a591b/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be95f1f25e00995a74485375710daf96/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/1b0dbf1721e9306c2061af418b4a4873/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/8d11cc024544f70c4953f0b756bb261e/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0eda67e8421fd454bdae046589ba069e/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dafna/.gradle/caches/8.14.2/transforms/878a5a6b825aefbe16d137b3c0484412/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/1611cc0a80ca681f6b19b2a6b5d462ef/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/922944e2e86dce31e393f32c29341c20/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/8ad96e9c3eb708797ed4e0a3ddd3db21/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/470cb77024cededcf1ece61187f5b9e4/transformed/room-ktx-2.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/860d47dec907c001762c2dbfa0aa5607/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/5d3966c064c51f1498ef5ab3f0bbc44c/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6402537a2beb21f0643696752d73a213/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/d7455d94efa688afe253d483e40d4478/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/7c05a2c61efc8202f852f8c0d0acb0be/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0a1a88c4cec3e118196127336bab68ac/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/4e073cdab81d48ec4b36fea96020aab0/transformed/sqlite-2.4.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dafna/.gradle/caches/8.14.2/transforms/69847fa5903674db1b8cf1750f865998/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d9cd73a48e4cc94a88cd6151c1d68da6/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/c8842101d0fc0c330f8458da1ff09fab/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e43443269dc051aec6444c5bc4554fd0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d96a938f3bac687b47bf9b78e5f5240f/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/df92007301be1c64c54f76b330f0c7a9/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:7:5-79
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:8:5-68
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:8:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:9:5-81
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:25:5-81
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:9:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:10:5-77
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:26:5-77
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:10:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:11:5-87
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:11:22-84
+application
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:13:5-75:19
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:13:5-75:19
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e43443269dc051aec6444c5bc4554fd0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e43443269dc051aec6444c5bc4554fd0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:17:9-35
+	android:label
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:16:9-41
+	tools:targetApi
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:19:9-29
+	android:allowBackup
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:15:9-35
+	android:theme
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:18:9-60
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:14:9-40
+activity#com.example.todoapp.MainActivity
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:21:9-30:20
+	android:label
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:24:13-45
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:23:13-36
+	android:theme
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:25:13-64
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:22:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:26:13-29:29
+action#android.intent.action.MAIN
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:27:17-69
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:27:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:28:17-77
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:28:27-74
+provider#com.example.todoapp.provider.TodoContentProvider
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:33:9-38:83
+	android:readPermission
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:37:13-78
+	android:authorities
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:35:13-63
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:36:13-36
+	android:writePermission
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:38:13-80
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:34:13-57
+receiver#com.example.todoapp.receiver.BootReceiver
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:41:9-49:20
+	android:enabled
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:43:13-35
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:44:13-36
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:42:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+category:name:android.intent.category.DEFAULT
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:45:13-48:29
+	android:priority
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:45:28-51
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:17-79
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:46:25-76
+category#android.intent.category.DEFAULT
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:47:17-76
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:47:27-73
+receiver#com.example.todoapp.receiver.NetworkReceiver
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:51:9-58:20
+	android:enabled
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:53:13-35
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:54:13-36
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:52:13-53
+intent-filter#action:name:android.net.conn.CONNECTIVITY_ACTION
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:55:13-57:29
+action#android.net.conn.CONNECTIVITY_ACTION
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:56:17-79
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:56:25-76
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:68:9-73:56
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:53:9-59:35
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:71:13-77
+	android:exported
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:72:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:70:13-44
+	android:foregroundServiceType
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:73:13-53
+	android:name
+		ADDED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml:69:13-81
+uses-sdk
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/45314c7a2de725c8fea51892f732b1b5/transformed/work-runtime-ktx-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/45314c7a2de725c8fea51892f732b1b5/transformed/work-runtime-ktx-2.9.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/da03dc7780a3c89bbeb95b4407c1aa0e/transformed/hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.hilt:hilt-work:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/da03dc7780a3c89bbeb95b4407c1aa0e/transformed/hilt-work-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/bb8f87c1b833fb06f3daedadec3261a6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/bb8f87c1b833fb06f3daedadec3261a6/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/2723ab5965872a4b8ee8bb699aee5941/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/2723ab5965872a4b8ee8bb699aee5941/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/f1c53d8c3bf4fe73a3ecae0febe4de3d/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/f1c53d8c3bf4fe73a3ecae0febe4de3d/transformed/navigation-common-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/d4fd371423a4bfaf0c68ce0ea138e032/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/d4fd371423a4bfaf0c68ce0ea138e032/transformed/navigation-runtime-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/48740bcc6c82a9e47c03195e214e10b6/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/48740bcc6c82a9e47c03195e214e10b6/transformed/navigation-common-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/db68150a738946f0a1d2e79f43cca66a/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/db68150a738946f0a1d2e79f43cca66a/transformed/navigation-runtime-ktx-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/c03bfcb639e2a483715a65a536f2bbfd/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.8.5] /Users/dafna/.gradle/caches/8.14.2/transforms/c03bfcb639e2a483715a65a536f2bbfd/transformed/navigation-compose-2.8.5/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/58ca0e731d9e49e423b50d50a9fd64e8/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/58ca0e731d9e49e423b50d50a9fd64e8/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/db0b5e4af6956eb95f74947beb6a2d6d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/db0b5e4af6956eb95f74947beb6a2d6d/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/e75f3ed6d967d60c408e34b8a482b70b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/e75f3ed6d967d60c408e34b8a482b70b/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/79d72d5c8a441e711591452cf67c5ee6/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/79d72d5c8a441e711591452cf67c5ee6/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/36045a46e5338fab2d14f085a86f500a/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/36045a46e5338fab2d14f085a86f500a/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/956c2f1ed281e5f09dde81b365f19eaf/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/956c2f1ed281e5f09dde81b365f19eaf/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/baea8551e04702bd83accdfbc02719a0/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/baea8551e04702bd83accdfbc02719a0/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/942ee7ea0256a0813aa57c68cc6f2aa0/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/942ee7ea0256a0813aa57c68cc6f2aa0/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/6d2440d91b8ca5a5a04c63fa1ff3d851/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/6d2440d91b8ca5a5a04c63fa1ff3d851/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be1897c719aa461820318ebe58a81910/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be1897c719aa461820318ebe58a81910/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f96d4d6e9e75426fdb2da44873cf7400/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f96d4d6e9e75426fdb2da44873cf7400/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f33c6e318dc50d931569cde748611034/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/f33c6e318dc50d931569cde748611034/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/987a73308b3de379455abd9c684f704f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/987a73308b3de379455abd9c684f704f/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/a01c5c4e3c03dc28d33c3fa39588d5f3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/a01c5c4e3c03dc28d33c3fa39588d5f3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/aa3cef8084b370d5f2aa8006d3dce82a/transformed/hilt-android-2.50/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/aa3cef8084b370d5f2aa8006d3dce82a/transformed/hilt-android-2.50/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dafna/.gradle/caches/8.14.2/transforms/ece12c9ae43758b35df0f75592a0d0a5/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /Users/dafna/.gradle/caches/8.14.2/transforms/ece12c9ae43758b35df0f75592a0d0a5/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/0fb92d267aa85383126a5a1dc5ed07b8/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/0fb92d267aa85383126a5a1dc5ed07b8/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/f02f6eaba02b8b1f453de72e9cd7385a/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/f02f6eaba02b8b1f453de72e9cd7385a/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/604663ff3e0211e3370c5e97410515a6/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.3] /Users/dafna/.gradle/caches/8.14.2/transforms/604663ff3e0211e3370c5e97410515a6/transformed/activity-compose-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/779d5eec53e33aa9bbd08536c3fe7467/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/779d5eec53e33aa9bbd08536c3fe7467/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/34e1b7a23f4fc345281e2059f985eab0/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/34e1b7a23f4fc345281e2059f985eab0/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/29958f319a38759a1b229dce5797f1f7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/29958f319a38759a1b229dce5797f1f7/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/0e50014f036547b2f28773a3f772a269/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/0e50014f036547b2f28773a3f772a269/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/70126eeb3bd4c61bea3184c599a689f4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/70126eeb3bd4c61bea3184c599a689f4/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/3a17b1dd3786bf869fc111a532b669e6/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/3a17b1dd3786bf869fc111a532b669e6/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/0fd27a0f708737e5b6085d557baf2e63/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/dafna/.gradle/caches/8.14.2/transforms/0fd27a0f708737e5b6085d557baf2e63/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/c6eb4689b2accd797c354fffa543edf8/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/c6eb4689b2accd797c354fffa543edf8/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/477fa06ebbe8453737731ff5051db6a5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/477fa06ebbe8453737731ff5051db6a5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/f6870c5c66bd687d27fd73f1dca4da4e/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/f6870c5c66bd687d27fd73f1dca4da4e/transformed/lifecycle-service-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/d2d4f674c5525b9d17439af2a3be5df9/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/d2d4f674c5525b9d17439af2a3be5df9/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/fb6a2e34ef08892a9d093bb6340b1daf/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/fb6a2e34ef08892a9d093bb6340b1daf/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/38ed932ed815965697cc61ba04cbd33d/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/38ed932ed815965697cc61ba04cbd33d/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/280712c2f5d7edc728e5a07aba41944b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/280712c2f5d7edc728e5a07aba41944b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/76b17840e8a333d2f4e985075190f5e7/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/76b17840e8a333d2f4e985075190f5e7/transformed/lifecycle-viewmodel-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/504033d29f04df31a1b52a1fe58a591b/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/504033d29f04df31a1b52a1fe58a591b/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be95f1f25e00995a74485375710daf96/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/be95f1f25e00995a74485375710daf96/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/1b0dbf1721e9306c2061af418b4a4873/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/1b0dbf1721e9306c2061af418b4a4873/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/8d11cc024544f70c4953f0b756bb261e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/8d11cc024544f70c4953f0b756bb261e/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0eda67e8421fd454bdae046589ba069e/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0eda67e8421fd454bdae046589ba069e/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dafna/.gradle/caches/8.14.2/transforms/878a5a6b825aefbe16d137b3c0484412/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/dafna/.gradle/caches/8.14.2/transforms/878a5a6b825aefbe16d137b3c0484412/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/1611cc0a80ca681f6b19b2a6b5d462ef/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/1611cc0a80ca681f6b19b2a6b5d462ef/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/922944e2e86dce31e393f32c29341c20/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/922944e2e86dce31e393f32c29341c20/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/8ad96e9c3eb708797ed4e0a3ddd3db21/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/8ad96e9c3eb708797ed4e0a3ddd3db21/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/470cb77024cededcf1ece61187f5b9e4/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/470cb77024cededcf1ece61187f5b9e4/transformed/room-ktx-2.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/860d47dec907c001762c2dbfa0aa5607/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/860d47dec907c001762c2dbfa0aa5607/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/5d3966c064c51f1498ef5ab3f0bbc44c/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/5d3966c064c51f1498ef5ab3f0bbc44c/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6402537a2beb21f0643696752d73a213/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6402537a2beb21f0643696752d73a213/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/d7455d94efa688afe253d483e40d4478/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/d7455d94efa688afe253d483e40d4478/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/7c05a2c61efc8202f852f8c0d0acb0be/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/7c05a2c61efc8202f852f8c0d0acb0be/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0a1a88c4cec3e118196127336bab68ac/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/0a1a88c4cec3e118196127336bab68ac/transformed/sqlite-framework-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/4e073cdab81d48ec4b36fea96020aab0/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] /Users/dafna/.gradle/caches/8.14.2/transforms/4e073cdab81d48ec4b36fea96020aab0/transformed/sqlite-2.4.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dafna/.gradle/caches/8.14.2/transforms/69847fa5903674db1b8cf1750f865998/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/dafna/.gradle/caches/8.14.2/transforms/69847fa5903674db1b8cf1750f865998/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d9cd73a48e4cc94a88cd6151c1d68da6/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d9cd73a48e4cc94a88cd6151c1d68da6/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/c8842101d0fc0c330f8458da1ff09fab/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/c8842101d0fc0c330f8458da1ff09fab/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e43443269dc051aec6444c5bc4554fd0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e43443269dc051aec6444c5bc4554fd0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d96a938f3bac687b47bf9b78e5f5240f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/dafna/.gradle/caches/8.14.2/transforms/d96a938f3bac687b47bf9b78e5f5240f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/df92007301be1c64c54f76b330f0c7a9/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.50] /Users/dafna/.gradle/caches/8.14.2/transforms/df92007301be1c64c54f76b330f0c7a9/transformed/dagger-lint-aar-2.50/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/dafna/Education/kotlinqa_network_testing_examples-62218-1c837a/todo-app-advanced/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6e913f5e37849d713a07b21a2249ee02/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:47:13-84
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.1] /Users/dafna/.gradle/caches/8.14.2/transforms/6fe1884205c644cb416e6192e433694a/transformed/work-runtime-2.9.1/AndroidManifest.xml:140:25-85
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/b04b1e93f1af5870bb84efee47a3491b/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.6] /Users/dafna/.gradle/caches/8.14.2/transforms/9e940dbc0d933df97450a4e437cc8aff/transformed/ui-test-manifest-1.7.6/AndroidManifest.xml:24:13-63
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/dafna/.gradle/caches/8.14.2/transforms/94b30eefe7a76f11a82214976ff79044/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/dafna/.gradle/caches/8.14.2/transforms/ca2f021444aed63a6f116d302a00f582/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.todoapp.advanced.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/dafna/.gradle/caches/8.14.2/transforms/e749619a6c7c6eb07bded46356e0a391/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] /Users/dafna/.gradle/caches/8.14.2/transforms/4df6d28dcc0c952e8f208eac6ac6c492/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/dafna/.gradle/caches/8.14.2/transforms/32e8827fd38cb6fc2e7dd0a94e643a5c/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
